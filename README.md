@@ -15,5 +15,7 @@
 - chromium
 - feh (optional)
 
+MY TELEGRAM CHANNEL CTF: https://t.me/+qO0CM4_kHAUzYmU0
+
 **Raw wallpaper:**
 ![raw_wallpaper](https://i.imgur.com/lkiEgoT.jpg)
