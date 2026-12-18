@@ -1,5 +1,12 @@
-# My arch linux dotfiles
-**Good Luck!**
+# i3wm-lain
+
+A Serial Experiments Lain desktop setup for i3 on Arch Linux (X11).
+
+This is a snapshot, not an installer. Back up your existing configuration
+and copy only the pieces you want. Before restarting i3, set your wallpaper
+path, adjust monitor names and resolution, and review commands that use
+`/home/paul`. The Alt-Tab binding references a script not included here.
+Use the bundled wal palette or regenerate it with pywal.
 
 ![my rice](https://i.imgur.com/m94Vhzp.png)
 
